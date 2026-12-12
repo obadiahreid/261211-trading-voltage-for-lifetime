@@ -1,0 +1,18 @@
+{
+  "geometry_nm": {
+    "bhj": 131.0,
+    "etl": 98.0
+  },
+  "voltage_points": 161,
+  "offset_points": 21,
+  "zero_offset_current_ma_cm2": 6.620562660501427,
+  "peak_current": {
+    "offset_v": 0.12,
+    "current_ma_cm2": 10.727725664575042
+  },
+  "peak_efficiency": {
+    "offset_v": 0.06,
+    "efficiency_percent": 1.6449384252955508
+  },
+  "maximum_relative_rhs_residual": 0.0013228670155514435
+}
